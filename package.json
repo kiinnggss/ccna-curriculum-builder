@@ -1,0 +1,16 @@
+{
+  "name": "ccna-curriculum-builder",
+  "version": "1.0.0",
+  "description": "CCNA 200-301 Master Curriculum HTML/PDF Compiler and Assembly Engine",
+  "main": "build.js",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "keywords": [
+    "ccna",
+    "cisco",
+    "curriculum",
+    "builder"
+  ],
+  "license": "ISC"
+}
